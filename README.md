@@ -54,7 +54,7 @@
 
 | Папка / файл | Что это |
 |---|---|
-| [docs/research.md](docs/research.md) | описание миссии, физика полёта, расчёт Δv и источники |
+| [docs/research.md](docs/research.md) | описание миссии, физика полёта, расчёт Δv и источники, файлы отчёта и презентации проекта|
 | [Автопилот и телеметрия](ksp%28autopilot_telemetry%29/) | скрипты управления полётом и записи данных |
 | [flight_data/final3.csv](flight_data/final3.csv) | телеметрия итогового полёта |
 | [flight_data/plot_flight_v2.py](flight_data/plot_flight_v2.py) | построение графиков по телеметрии |
