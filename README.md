@@ -2,7 +2,7 @@
 
 **Перелёт с орбиты Кербина на орбиту Муны** · МАИ · М8О-114БВ-26
 
-[Краткий отчёт](docs/report.pdf) · [Презентация](docs/LunarProspector_KSP.pdf) · [Модель и графики](docs/research.md) · [Телеметрия](flight_data/experiment.csv)
+[Отчёт](docs/Lunar_Prospector_отчёт.pdf) · [Презентация](docs/LunarProspector_презентация.pdf) · [Модель и графики](docs/research.md) · [Телеметрия](flight_data/experiment.csv)
 
 ## О проекте
 
