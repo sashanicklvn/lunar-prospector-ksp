@@ -46,6 +46,8 @@
 | [Данные](flight_data/experiment.csv) | [Подготовка журнала](flight_data/prepare.py) и [условия воспроизведения](docs/experiment.md) |
 | [Ракета](rocket/lunar_prospector.craft) | Конструкция аппарата в KSP 1 |
 
+Видеоотчет и видео полета доступны по ссылке: https://disk.yandex.ru/d/UhvIzO7oRGsEaQ
+
 ## Команда «Lunar Prospector»
 
 | Участница | Направление |
